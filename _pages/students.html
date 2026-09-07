@@ -15,8 +15,8 @@ author_profile: true
 <ul class="people-list">
 {% for person in site.data.people.current_students %}
   <li>
-    <strong>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</strong><br>
-    {{ person.degree }}, {{ person.affiliation }} · started {{ person.start_year }}
+    <strong>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</strong> · Since {{ person.start_year }}<br>
+    {{ person.degree }}, {{ person.affiliation }}{% if person.coadvisor %} · Coadvisors: {{ person.coadvisor }}{% endif %}
   </li>
 {% endfor %}
 </ul>
@@ -30,8 +30,8 @@ author_profile: true
 <ul class="people-list">
 {% for person in site.data.people.alumni %}
   <li>
-    <strong>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</strong><br>
-    {{ person.degree }}, {{ person.affiliation }} · {{ person.start_year }}{% if person.end_year %}–{{ person.end_year }}{% endif %}
+    <strong>{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</strong> · {{ person.start_year }}{% if person.end_year %}–{{ person.end_year }}{% endif %} <br>
+    {{ person.degree }}, {{ person.affiliation }}{% if person.coadvisor %} · Coadvisors: {{ person.coadvisor }}{% endif %}
     {% if person.next_position %}<br>Next position: {{ person.next_position }}{% endif %}
   </li>
 {% endfor %}

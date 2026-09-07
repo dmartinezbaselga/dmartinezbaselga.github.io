@@ -13,11 +13,13 @@ current_students:
   start_year: 2026
   affiliation: "TU Delft"
   degree: "MSc"
+  coadvisor: Yanbo Wang, Javier Alonso-Mora
   url: #"https://example.com/alice"
 - name: "Denis C. Patrascu"
   start_year: 2025
   affiliation: "University of Zaragoza"
   degree: "MSc"
+  coadvisor: Luis Riazuelo
   url: #"https://example.com/alice"
 
 
@@ -35,6 +37,7 @@ alumni:
   end_year: #2023
   affiliation: "TU Delft"
   degree: "BSc"
+  coadvisor: Andrei-Carlo Papuc, Khaled Mustafa, Javier Alonso-Mora
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
 - name: "Christiaan Peppelman"
@@ -42,12 +45,14 @@ alumni:
   end_year: #2023
   affiliation: "TU Delft"
   degree: "BSc"
+  coadvisor: Andrei-Carlo Papuc, Khaled Mustafa, Javier Alonso-Mora
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
 - name: "Sitor Sla"
   start_year: 2026
   end_year: #2023
   affiliation: "TU Delft"
+  coadvisor: Andrei-Carlo Papuc, Khaled Mustafa, Javier Alonso-Mora
   degree: "BSc"
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
@@ -55,6 +60,7 @@ alumni:
   start_year: 2026
   end_year: #2023
   affiliation: "TU Delft"
+  coadvisor: Andrei-Carlo Papuc, Khaled Mustafa, Javier Alonso-Mora
   degree: "BSc"
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
@@ -63,6 +69,7 @@ alumni:
   end_year: #2023
   affiliation: "University of Zaragoza"
   degree: "BSc"
+  coadvisor: Luis Montano
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
 - name: "Jaime Ezpeleta"
@@ -70,6 +77,7 @@ alumni:
   end_year: #2023
   affiliation: "University of Zaragoza"
   degree: "MSc"
+  coadvisor: Luis Montano
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
 - name: "Celia Mainar"
@@ -77,6 +85,7 @@ alumni:
   end_year: #2023
   affiliation: "University of Zaragoza"
   degree: "BSc"
+  coadvisor: Luis Riazuelo
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
 - name: "Jorge Martínez"
@@ -84,5 +93,6 @@ alumni:
   end_year: #2023
   affiliation: "University of Zaragoza"
   degree: "BSc"
+  coadvisor: Luis Montano
   next_position: #"Optional next role"
   url: #"https://optional-personal-page.example"
