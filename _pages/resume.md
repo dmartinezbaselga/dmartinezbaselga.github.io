@@ -14,6 +14,7 @@ author_profile: true
 - **FPI grant**, University of Zaragoza (Spain), September 2021 - September 2025
 - **Research Assistant**, University of Zaragoza (Spain), September 2025 - November 2025
 - **Postdoctoral Researcher**, TU Delft (Netherlands), November 2025 - September 2026
+- **Assistant Professor**, University of Zaragoza (Spain), October 2026 - now
 
 ## Education
 

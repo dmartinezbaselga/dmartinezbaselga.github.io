@@ -9,18 +9,31 @@ open_projects:
 #   degree: "PhD"
 #   url: "https://optional-personal-page.example"
 current_students: 
+- name: "Denis C. Patrascu"
+  start_year: 2026
+  affiliation: "University of Zaragoza"
+  degree: "PhD"
+  coadvisor: Luis Riazuelo
+  url: #"https://example.com/alice"
 - name: "Josh Lau"
   start_year: 2026
   affiliation: "TU Delft"
   degree: "MSc"
   coadvisor: Yanbo Wang, Javier Alonso-Mora
   url: #"https://example.com/alice"
-- name: "Denis C. Patrascu"
-  start_year: 2025
+- name: "Panagiotis Sarikas"
+  start_year: 2026
+  affiliation: "TU Delft"
+  degree: "MSc"
+  coadvisor: Andrei-Carlo Papuc, Javier Alonso-Mora
+  url: #"https://example.com/alice"
+- name: "Jorge Armas"
+  start_year: 2026
   affiliation: "University of Zaragoza"
   degree: "MSc"
-  coadvisor: Luis Riazuelo
+  coadvisor: Borja Espejo
   url: #"https://example.com/alice"
+
 
 
 # Alumni can additionally include `next_position` and `end_year`.
@@ -32,6 +45,14 @@ current_students:
 #   next_position: "Optional next role"
 #   url: "https://optional-personal-page.example"
 alumni:
+- name: "Denis C. Patrascu"
+  start_year: 2026
+  end_year: #2023
+  affiliation: "University of Zaragoza"
+  degree: "MSc"
+  coadvisor: Luis Riazuelo
+  next_position: #"Optional next role"
+  url: #"https://optional-personal-page.example"
 - name: "Dion van Santen"
   start_year: 2026
   end_year: #2023
